@@ -1,0 +1,13 @@
+package org.bouncycastle.util;
+
+public final class Times {
+  public static long nanoTime() {
+    return System.nanoTime();
+  }
+}
+
+
+/* Location:              C:\Users\Theo Garcia\Desktop\hytale moding\FirstMod\libs\HytaleServer.jar!\org\bouncycastl\\util\Times.class
+ * Java compiler version: 8 (52.0)
+ * JD-Core Version:       1.1.3
+ */
